@@ -1,0 +1,34 @@
+body{
+    background-color: rgb(190, 184, 184);
+}
+header{
+    background-color: beige;
+}
+nav{
+    background-color: rgb(231, 219, 204);
+    /*alto = height*/
+    height: 190px;
+    display: flex;
+    /*posición horizontal*/
+    justify-content: space-between;
+    /*posición vertical*/
+    align-items: center;
+}
+a{
+    border: 3px black solid;
+    padding: 20px;
+    margin: 10px;
+}
+
+.fila{
+    display: flex;
+    width: 100%;
+}
+.producto{
+    background-color: cornflowerblue;
+    color: white;
+    margin: 10px;
+    width: 25%;
+}
+
+

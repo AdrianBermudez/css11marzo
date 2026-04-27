@@ -1,0 +1,41 @@
+body{
+    background-color: rgb(190, 184, 184);
+}
+header{
+    background-color: beige;
+}
+nav{
+    background-color: rgb(231, 219, 204);
+    /*alto = height*/
+    height: 190px;
+    display: flex;
+    /*posición horizontal*/
+    justify-content: space-between;
+    /*posición vertical*/
+    align-items: center;
+}
+a{
+    border: 3px black solid;
+    padding: 20px;
+    margin: 10px;
+}
+
+.producto-imagen{
+    width: 150px;
+}
+.producto-tabla{
+    border-collapse: collapse;
+    border: 1px black solid;
+    text-align: center;
+    margin: 20px;
+    width: 25%;
+   
+}
+.producto-tabla td{
+    padding-bottom: 10px;
+  
+}
+main{
+    display: flex;
+    flex-wrap: wrap
+}

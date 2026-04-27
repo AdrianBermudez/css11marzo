@@ -1,0 +1,26 @@
+.ulmenu ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    /*oculta el contenido que pasa el tamaño del contenedor*/
+    overflow: hidden;
+    background-color: #333;
+    width: 100%;
+}
+.limenu{
+    float: left;
+}
+.limenu a{
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    /*Quita subrayado de a*/
+    text-decoration: none;
+}
+.limenu a:hover{
+    background-color: #e51f1f;
+}
+h1:hover{
+    color: #e51f1f;
+}
